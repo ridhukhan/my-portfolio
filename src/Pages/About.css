@@ -1,0 +1,50 @@
+.about-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+  background: #0f172a;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.about-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-left h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.about-right {
+  flex: 2;
+  max-width: 600px;
+}
+
+.about-right h2 {
+  margin-top: 0;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.about-right p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* মোবাইলে রেসপনসিভ */
+@media (max-width: 768px) {
+  .about-page {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-left {
+    margin-bottom: 20px;
+  }
+}

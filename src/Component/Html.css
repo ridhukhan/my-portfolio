@@ -1,0 +1,26 @@
+.htmlCo{
+    margin-left: 40px;
+    background-color: cadetblue;
+    width: 30%;
+    margin-top: 10%;
+ min-height: 400px;
+ max-height: 400px;
+ max-width: 500px;
+ min-width: 400px;
+ box-shadow: 5px 9px 19px #444;
+ text-align: left;
+}
+.htmlCo ul li{
+    align-items: start;
+    display: flex;
+    flex-direction: column;
+    font-size: large;
+    justify-content: left;
+    text-align: start;
+    list-style: none;
+    margin-right: 40px;
+}
+.htmlCo h1{
+    text-align: center;
+    background-color: rgb(200, 255, 0);
+}

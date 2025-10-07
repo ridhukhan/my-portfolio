@@ -1,0 +1,23 @@
+.navbar1{
+    display: flex;
+    background-color: antiquewhite;
+    box-shadow: 2px 7px 15px #444666;
+    z-index: 999;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+ul{
+    justify-content: center;
+    margin-left: 40%;
+}
+ ul li{
+    display: inline-flex;
+  list-style: none;
+  text-decoration: none;
+  justify-content: center;
+  text-align: center;
+  margin: 15px;
+  margin-inline: 10px;
+
+}
